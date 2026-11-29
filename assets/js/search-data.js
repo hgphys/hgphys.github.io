@@ -44,7 +44,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-arxiv-weekly-digest-2026-w47-11-16-11-20",
+        },{id: "post-arxiv-weekly-digest-2026-w48-11-23-11-26",
+        
+          title: "arXiv Weekly Digest: 2026-W48 (11/23–11/26)",
+        
+        description: "議会の共同提案や企業間の取引、学級の友人関係といった集団の関係を高次の構造で捉える研究と、LLM を判定者や創作の相棒として使うときの信頼性と多様性を確かめる研究が並んだ週。",
+        keywords: "共同提案, 米国議会, ハイパーグラフ, 連合の規模, 高次の同期, cup 積, 蔵本モデル, ヒステリシス, 有向ハイパーグラフ, コミュニティ検出, 企業間取引ネットワーク, 人流データ, 遭遇確率, 交差的な分断, Coleman 指数, 学級編成, AI による口頭試問, プログラミング教育, 人と AI の共創, 集団の多様性, LLM 判定者, 参照解答, ペロブスカイト太陽電池",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/arxiv-weekly-w48/";
+          
+        },
+      },{id: "post-arxiv-weekly-digest-2026-w47-11-16-11-20",
         
           title: "arXiv Weekly Digest: 2026-W47 (11/16–11/20)",
         
