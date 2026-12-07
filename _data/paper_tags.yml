@@ -7,7 +7,7 @@
     - { id: "social-network", label: "社会ネットワークの実証", posts: 6 }
     - { id: "network-formation", label: "ネットワークの生成", posts: 4 }
     - { id: "multilayer-network", label: "多層ネットワーク", posts: 6 }
-    - { id: "network-inference", label: "推定・帰無モデル", posts: 10 }
+    - { id: "network-inference", label: "推定・帰無モデル", posts: 11 }
 - group: "ネットワーク上のダイナミクス"
   tags:
     - { id: "opinion-dynamics", label: "意見のダイナミクス", posts: 13 }
@@ -23,26 +23,26 @@
     - { id: "higher-order-dynamics", label: "高次の相互作用", posts: 22 }
 - group: "社会と経済"
   tags:
-    - { id: "economic-network", label: "経済・サプライチェーン", posts: 11 }
+    - { id: "economic-network", label: "経済・サプライチェーン", posts: 12 }
     - { id: "urban-mobility", label: "都市・移動", posts: 3 }
     - { id: "culture-language", label: "文化・言語", posts: 2 }
-    - { id: "science-of-science", label: "科学の科学", posts: 3 }
+    - { id: "science-of-science", label: "科学の科学", posts: 4 }
 - group: "LLM"
   tags:
-    - { id: "llm-agent", label: "LLM エージェント", posts: 24 }
-    - { id: "llm-evaluation", label: "LLM の評価", posts: 15 }
-    - { id: "collective-deliberation", label: "議論・集合知", posts: 4 }
-    - { id: "knowledge-graph", label: "知識グラフ・談話", posts: 7 }
-    - { id: "human-ai-interaction", label: "人と AI の協働", posts: 11 }
+    - { id: "llm-agent", label: "LLM エージェント", posts: 25 }
+    - { id: "llm-evaluation", label: "LLM の評価", posts: 16 }
+    - { id: "collective-deliberation", label: "議論・集合知", posts: 5 }
+    - { id: "knowledge-graph", label: "知識グラフ・談話", posts: 8 }
+    - { id: "human-ai-interaction", label: "人と AI の協働", posts: 12 }
 - group: "教育"
   tags:
-    - { id: "education", label: "教育・学習の分析", posts: 14 }
+    - { id: "education", label: "教育・学習の分析", posts: 15 }
 - group: "画像と動作"
   tags:
     - { id: "pose-estimation", label: "姿勢推定", posts: 16 }
     - { id: "3d-reconstruction", label: "3 次元復元", posts: 6 }
     - { id: "video-understanding", label: "動画の理解", posts: 18 }
-    - { id: "sports-analytics", label: "スポーツ", posts: 19 }
+    - { id: "sports-analytics", label: "スポーツ", posts: 20 }
 - group: "方法"
   tags:
     - { id: "gnn-representation", label: "GNN・表現学習", posts: 9 }
