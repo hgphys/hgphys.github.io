@@ -44,7 +44,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-arxiv-weekly-digest-2026-w48-11-23-11-26",
+        },{id: "post-arxiv-weekly-digest-2026-w49-11-30-12-04",
+        
+          title: "arXiv Weekly Digest: 2026-W49 (11/30–12/04)",
+        
+        description: "企業間の取引ネットワークを国をまたいで復元し、その組み替えを測る研究と、LLM の判定者や査読者の誤りが互いに相関していて、数を増やしても独立な判断にならないことを示す研究が並んだ週。",
+        keywords: "企業間取引ネットワーク, 転移学習, ネットワークの再構成, システミックリスク, 取引関係の組み替え, 帰無モデル, Lean, Mathlib, 知識の圧縮, 定理の再利用, AI による証明, LLM 判定者, 誤差の相関, 答えのキー, reward model, 実効的な人数, LLM による査読, Spearman–Brown の式, 人と AI の協働, 項目反応理論, 心の理論, 生成 AI のファシリテータ, 協調的な知識構築, Epistemic Network Analysis, トランポリン, 動作の質の評価, 3 次元人体復元",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/arxiv-weekly-w49/";
+          
+        },
+      },{id: "post-arxiv-weekly-digest-2026-w48-11-23-11-26",
         
           title: "arXiv Weekly Digest: 2026-W48 (11/23–11/26)",
         
