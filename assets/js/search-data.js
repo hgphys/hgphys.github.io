@@ -44,7 +44,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-arxiv-weekly-digest-2026-w49-11-30-12-04",
+        },{id: "post-arxiv-weekly-digest-2026-w50-12-07-12-11",
+        
+          title: "arXiv Weekly Digest: 2026-W50 (12/07–12/11)",
+        
+        description: "集団宛てのやりとりや有向ネットワークの構造を測る研究と、人や LLM エージェントの集団が他者の答えを写して早く固まる過程を解析・実験で示す研究、LLM による測定と LLM についての知見の信頼性を問い直す研究が並んだ週。",
+        keywords: "ハイパーグラフ, 互恵性, 帰無モデル, 有向ネットワーク, コミュニティ検出, 確率的ブロックモデル, Bradley–Terry モデル, 階層, 渋滞の波, 交通事故, I-24 MOTION, 群衆の知恵, 社会的影響, 逐次推定, 中央値, 経路依存, 社会的慣習, 命名ゲーム, LLM エージェント, 造語, エージェントの群れ, 早すぎる収束, ALE-Bench, アイデアの出どころ, 多人数の会議, AMI, ICSI, 会議要約, LLM の知見の再評価, 迎合",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/arxiv-weekly-w50/";
+          
+        },
+      },{id: "post-arxiv-weekly-digest-2026-w49-11-30-12-04",
         
           title: "arXiv Weekly Digest: 2026-W49 (11/30–12/04)",
         
