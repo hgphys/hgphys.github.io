@@ -44,7 +44,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-arxiv-weekly-digest-2026-w50-12-07-12-11",
+        },{id: "post-arxiv-weekly-digest-2026-w51-12-14-12-18",
+        
+          title: "arXiv Weekly Digest: 2026-W51 (12/14–12/18)",
+        
+        description: "ノードの時系列や相関からネットワークの構造と動力学をどこまで読み取れるかを情報量で詰める研究と、LLM や人の判定の信頼性を誤りの出どころまで分けて測る研究、LLM のヒントやマルチモーダル解析を教室で確かめる研究が並んだ週。",
+        keywords: "粗視化, 繰り込み, 因果的創発, 下向き因果, ネットワーク推定, ネットワークの復元, 最小記述長, 相互情報量, Ising 模型, SIS モデル, 拡散の分配関数, 情報熱力学, ネットワークの成長, グラフニューラルネットワーク, 優先的選択, 循環的な相互依存, 経済支配理論, コミュニティ検出, 産業連関表, LLM 評価者, ルーブリック, 判定の信頼性, 誤りの相関, ヒント, 無作為化比較試験, ASSISTments, 最近接発達領域, マルチモーダル学習解析, エンゲージメント, ペアプログラミング, 動作の出来栄え評価, ハイパーグラフ, 骨格, 新体操",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/arxiv-weekly-w51/";
+          
+        },
+      },{id: "post-arxiv-weekly-digest-2026-w50-12-07-12-11",
         
           title: "arXiv Weekly Digest: 2026-W50 (12/07–12/11)",
         
