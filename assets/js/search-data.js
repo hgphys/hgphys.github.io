@@ -44,7 +44,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-arxiv-weekly-digest-2026-w51-12-14-12-18",
+        },{id: "post-arxiv-weekly-digest-2026-w52-12-21-12-25",
+        
+          title: "arXiv Weekly Digest: 2026-W52 (12/21–12/25)",
+        
+        description: "沈黙や人数、供給元の偏りが集団やネットワークの動きをどう変えるかを調べる研究と、LLM による社会の再現・議論・分類がどこで人や実データとずれるかを測る研究が並んだ週。",
+        keywords: "沈黙の螺旋, 有界信頼モデル, 高次相互作用, 時間変化するハイパーグラフ, 合意形成, 集団での自動研究, スケーリング則, 粗視化, 知識ハイパーグラフ, 医薬品の不足, サプライチェーン, 貿易ネットワーク, ホッジ・ラプラシアン, 単体複体, 点群, 社会シミュレーション, 情報拡散, 情報カスケード, マルチエージェント, 知識の統合, 論証, テキスト分類, 測定誤差, 銀標準, 生成 AI, 教育, 系統的レビュー, 画面設計, 自己調整学習",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/arxiv-weekly-w52/";
+          
+        },
+      },{id: "post-arxiv-weekly-digest-2026-w51-12-14-12-18",
         
           title: "arXiv Weekly Digest: 2026-W51 (12/14–12/18)",
         
